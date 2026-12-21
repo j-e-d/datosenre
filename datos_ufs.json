@@ -1,8 +1,4 @@
 UFS = [
-['16:00', 245, 774, '03d', 'Nubes Dispersas ', '31'],
-['16:05', 248, 774, '03d', 'Nubes Dispersas ', '31'],
-['16:10', 248, 2197, '04d', 'Nubes ', '31'],
-['16:15', 3564, 2197, '04d', 'Nubes ', '31'],
 ['16:20', 3564, 2197, '04d', 'Nubes ', '31'],
 ['16:25', 250, 2197, '03d', 'Nubes Dispersas ', '31'],
 ['16:30', 250, 2197, '03d', 'Nubes Dispersas ', '31'],
@@ -286,12 +282,16 @@ UFS = [
 ['15:40', 18352, 1, '01d', 'Cielo Claro ', '31'],
 ['15:45', 18026, 1, '01d', 'Cielo Claro ', '31'],
 ['15:50', 18034, 1, '01d', 'Cielo Claro ', '31'],
-['15:55', 16600, 1, '01d', 'Cielo Claro ', '31']
+['15:55', 16600, 1, '01d', 'Cielo Claro ', '31'],
+['16:00', 16600, 1, '10d', 'Lluvia Ligera ', '31'],
+['16:05', 16607, 1, '10d', 'Lluvia Ligera ', '31'],
+['16:10', 16451, 0, '01d', 'Cielo Claro ', '31'],
+['16:15', 23235, 0, '01d', 'Cielo Claro ', '31']
 ];
-Hora_del_pico_maximo_EDS: '15:15';
-Pico_maximo_EDS = '22053';
+Hora_del_pico_maximo_EDS: '16:15';
+Pico_maximo_EDS = '23235';
 Hora_del_pico_maximo_EDN: '06:30';
 Pico_maximo_EDN = '5892';
-Valor_actual_EDS = '16600';
-Valor_actual_EDN = '1';
-Hora_actual= '15:55';
+Valor_actual_EDS = '23235';
+Valor_actual_EDN = '0';
+Hora_actual= '16:15';
