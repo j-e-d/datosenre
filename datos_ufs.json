@@ -1,9 +1,4 @@
 UFS = [
-['10:20', 260, 1399, '03d', 'Nubes Dispersas ', '26'],
-['10:25', 261, 1399, '03d', 'Nubes Dispersas ', '26'],
-['10:30', 262, 1399, '03d', 'Nubes Dispersas ', '26'],
-['10:35', 615, 1399, '03d', 'Nubes Dispersas ', '26'],
-['10:40', 616, 1399, '03d', 'Nubes Dispersas ', '26'],
 ['10:45', 618, 1399, '03d', 'Nubes Dispersas ', '26'],
 ['10:50', 618, 1399, '03d', 'Nubes Dispersas ', '26'],
 ['10:55', 618, 1346, '03d', 'Nubes Dispersas ', '26'],
@@ -286,12 +281,17 @@ UFS = [
 ['10:00', 688, 1545, '10d', 'Lluvia De Gran Intensidad ', '24'],
 ['10:05', 692, 1545, '10d', 'Lluvia De Gran Intensidad ', '24'],
 ['10:10', 693, 2607, '10d', 'Lluvia De Gran Intensidad ', '24'],
-['10:15', 693, 2607, '10d', 'Lluvia De Gran Intensidad ', '24']
+['10:15', 693, 2607, '10d', 'Lluvia De Gran Intensidad ', '24'],
+['10:20', 695, 2607, '10d', 'Lluvia De Gran Intensidad ', '24'],
+['10:25', 695, 2607, '10d', 'Lluvia De Gran Intensidad ', '24'],
+['10:30', 698, 2045, '10d', 'Lluvia De Gran Intensidad ', '24'],
+['10:35', 698, 2045, '10d', 'Lluvia De Gran Intensidad ', '24'],
+['10:40', 1111, 2045, '10d', 'Lluvia Ligera ', '24']
 ];
 Hora_del_pico_maximo_EDS: '23:00';
 Pico_maximo_EDS = '11096';
 Hora_del_pico_maximo_EDN: '06:30';
 Pico_maximo_EDN = '5892';
-Valor_actual_EDS = '693';
-Valor_actual_EDN = '2607';
-Hora_actual= '10:15';
+Valor_actual_EDS = '1111';
+Valor_actual_EDN = '2045';
+Hora_actual= '10:40';
