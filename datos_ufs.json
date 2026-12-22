@@ -1,8 +1,4 @@
 UFS = [
-['20:20', 20706, 280, '11n', 'Tormenta Con Lluvia Ligera ', '27'],
-['20:25', 20706, 280, '11n', 'Tormenta Con Lluvia Ligera ', '27'],
-['20:30', 19767, 283, '11n', 'Tormenta Con Lluvia Ligera ', '27'],
-['20:35', 18531, 283, '10n', 'Lluvia De Gran Intensidad ', '26'],
 ['20:40', 18531, 283, '10n', 'Lluvia De Gran Intensidad ', '26'],
 ['20:45', 17992, 7453, '11n', 'Tormenta Con Lluvia Ligera ', '26'],
 ['20:50', 18174, 7453, '11n', 'Tormenta Con Lluvia Ligera ', '26'],
@@ -286,12 +282,16 @@ UFS = [
 ['20:00', 29832, 1611, '01d', 'Cielo Claro ', '30'],
 ['20:05', 29832, 1618, '01d', 'Cielo Claro ', '30'],
 ['20:10', 29799, 1090, '04d', 'Muy Nuboso ', '29'],
-['20:15', 29794, 1090, '04d', 'Muy Nuboso ', '29']
+['20:15', 29794, 1090, '04d', 'Muy Nuboso ', '29'],
+['20:20', 29794, 1090, '10n', 'Lluvia Moderada ', '29'],
+['20:25', 29830, 1090, '10n', 'Lluvia Moderada ', '29'],
+['20:30', 29855, 1086, '10n', 'Lluvia Moderada ', '29'],
+['20:35', 29834, 1086, '10n', 'Lluvia Ligera ', '29']
 ];
 Hora_del_pico_maximo_EDS: '22:50';
 Pico_maximo_EDS = '49609';
 Hora_del_pico_maximo_EDN: '21:45';
 Pico_maximo_EDN = '16545';
-Valor_actual_EDS = '29794';
-Valor_actual_EDN = '1090';
-Hora_actual= '20:15';
+Valor_actual_EDS = '29834';
+Valor_actual_EDN = '1086';
+Hora_actual= '20:35';
