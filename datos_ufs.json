@@ -1,9 +1,4 @@
 UFS = [
-['10:20', 5935, 418, '01d', 'Cielo Claro ', '24'],
-['10:25', 5935, 418, '01d', 'Cielo Claro ', '24'],
-['10:30', 6779, 418, '01d', 'Cielo Claro ', '24'],
-['10:35', 6779, 418, '01d', 'Cielo Claro ', '24'],
-['10:40', 6321, 418, '01d', 'Cielo Claro ', '24'],
 ['10:45', 6313, 2, '01d', 'Cielo Claro ', '24'],
 ['10:50', 6313, 2, '01d', 'Cielo Claro ', '24'],
 ['10:55', 6320, 2, '01d', 'Cielo Claro ', '24'],
@@ -286,12 +281,17 @@ UFS = [
 ['10:00', 216, 1407, '02d', 'Algo De Nubes ', '23'],
 ['10:05', 216, 1407, '02d', 'Algo De Nubes ', '23'],
 ['10:10', 216, 1407, '01d', 'Cielo Claro ', '23'],
-['10:15', 245, 1111, '01d', 'Cielo Claro ', '23']
+['10:15', 245, 1111, '01d', 'Cielo Claro ', '23'],
+['10:20', 247, 1111, '01d', 'Cielo Claro ', '23'],
+['10:25', 247, 1175, '01d', 'Cielo Claro ', '23'],
+['10:30', 252, 1175, '01d', 'Cielo Claro ', '23'],
+['10:35', 252, 1175, '01d', 'Cielo Claro ', '24'],
+['10:40', 252, 1175, '01d', 'Cielo Claro ', '24']
 ];
-Hora_del_pico_maximo_EDS: '10:30';
-Pico_maximo_EDS = '6779';
+Hora_del_pico_maximo_EDS: '11:55';
+Pico_maximo_EDS = '6463';
 Hora_del_pico_maximo_EDN: '06:20';
 Pico_maximo_EDN = '4356';
-Valor_actual_EDS = '245';
-Valor_actual_EDN = '1111';
-Hora_actual= '10:15';
+Valor_actual_EDS = '252';
+Valor_actual_EDN = '1175';
+Hora_actual= '10:40';
