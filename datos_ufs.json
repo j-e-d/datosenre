@@ -1,12 +1,4 @@
 UFS = [
-['15:40', 637, 0, '02d', 'Algo De Nubes ', '29'],
-['15:45', 637, 0, '02d', 'Algo De Nubes ', '29'],
-['15:50', 637, 0, '02d', 'Algo De Nubes ', '29'],
-['15:55', 637, 0, '02d', 'Algo De Nubes ', '29'],
-['16:00', 630, 0, '02d', 'Algo De Nubes ', '29'],
-['16:05', 635, 0, '02d', 'Algo De Nubes ', '29'],
-['16:10', 637, 0, '02d', 'Algo De Nubes ', '29'],
-['16:15', 685, 0, '02d', 'Algo De Nubes ', '29'],
 ['16:20', 694, 7, '02d', 'Algo De Nubes ', '29'],
 ['16:25', 5733, 7, '02d', 'Algo De Nubes ', '29'],
 ['16:30', 5261, 7, '02d', 'Algo De Nubes ', '29'],
@@ -286,12 +278,20 @@ UFS = [
 ['15:20', 6579, 151, '03d', 'Nubes Dispersas ', '32'],
 ['15:25', 6579, 151, '03d', 'Nubes Dispersas ', '32'],
 ['15:30', 11345, 6, '03d', 'Nubes Dispersas ', '32'],
-['15:35', 6617, 6, '03d', 'Nubes Dispersas ', '33']
+['15:35', 6617, 6, '03d', 'Nubes Dispersas ', '33'],
+['15:40', 6617, 6, '03d', 'Nubes Dispersas ', '33'],
+['15:45', 6620, 6, '03d', 'Nubes Dispersas ', '33'],
+['15:50', 17086, 6, '03d', 'Nubes Dispersas ', '33'],
+['15:55', 17108, 0, '03d', 'Nubes Dispersas ', '33'],
+['16:00', 15383, 0, '03d', 'Nubes Dispersas ', '33'],
+['16:05', 15391, 164, '03d', 'Nubes Dispersas ', '32'],
+['16:10', 15440, 164, '03d', 'Nubes Dispersas ', '32'],
+['16:15', 15389, 164, '03d', 'Nubes Dispersas ', '33']
 ];
-Hora_del_pico_maximo_EDS: '15:30';
-Pico_maximo_EDS = '11345';
+Hora_del_pico_maximo_EDS: '15:55';
+Pico_maximo_EDS = '17108';
 Hora_del_pico_maximo_EDN: '08:15';
 Pico_maximo_EDN = '4378';
-Valor_actual_EDS = '6617';
-Valor_actual_EDN = '6';
-Hora_actual= '15:35';
+Valor_actual_EDS = '15389';
+Valor_actual_EDN = '164';
+Hora_actual= '16:15';
