@@ -1,9 +1,4 @@
 UFS = [
-['19:00', 15985, 126, '03d', 'Nubes Dispersas ', '31'],
-['19:05', 15985, 126, '03d', 'Nubes Dispersas ', '31'],
-['19:10', 15881, 324, '01d', 'Cielo Claro ', '31'],
-['19:15', 15124, 324, '01d', 'Cielo Claro ', '31'],
-['19:20', 14617, 324, '01d', 'Cielo Claro ', '31'],
 ['19:25', 14617, 324, '01d', 'Cielo Claro ', '31'],
 ['19:30', 15594, 324, '01d', 'Cielo Claro ', '31'],
 ['19:35', 15594, 324, '01d', 'Cielo Claro ', '31'],
@@ -286,12 +281,17 @@ UFS = [
 ['18:40', 1703, 2314, '10d', 'Lluvia Moderada ', '21'],
 ['18:45', 1507, 2314, '10d', 'Lluvia Moderada ', '21'],
 ['18:50', 1335, 2314, '10d', 'Lluvia Moderada ', '21'],
-['18:55', 1342, 2304, '10d', 'Lluvia Moderada ', '21']
+['18:55', 1342, 2304, '10d', 'Lluvia Moderada ', '21'],
+['19:00', 1344, 2304, '10d', 'Lluvia Moderada ', '21'],
+['19:05', 1347, 2301, '10d', 'Lluvia Moderada ', '21'],
+['19:10', 1347, 2301, '10d', 'Lluvia Moderada ', '21'],
+['19:15', 2816, 2292, '10d', 'Lluvia Moderada ', '21'],
+['19:20', 2818, 2292, '10d', 'Lluvia Moderada ', '21']
 ];
-Hora_del_pico_maximo_EDS: '19:00';
-Pico_maximo_EDS = '15985';
+Hora_del_pico_maximo_EDS: '19:40';
+Pico_maximo_EDS = '15596';
 Hora_del_pico_maximo_EDN: '13:00';
 Pico_maximo_EDN = '5658';
-Valor_actual_EDS = '1342';
-Valor_actual_EDN = '2304';
-Hora_actual= '18:55';
+Valor_actual_EDS = '2818';
+Valor_actual_EDN = '2292';
+Hora_actual= '19:20';
